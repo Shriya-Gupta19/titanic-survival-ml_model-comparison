@@ -106,5 +106,3 @@ jupyter notebook
 
 
 ---
-
-⭐ If you found this useful, consider giving it a star!
